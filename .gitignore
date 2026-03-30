@@ -1,0 +1,20 @@
+# Python-specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Data-specific (Raw data is often too large for GitHub)
+data/raw/*.csv
+
+# System-specific
+.DS_Store
+Thumbs.db
+
+# Reports/Temporary
+reports/*.png
+*.log
